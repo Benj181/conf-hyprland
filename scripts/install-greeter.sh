@@ -11,9 +11,10 @@
 # The asserts below check the Arch/nwg-hello facts these steps rely on. If one
 # fires, the machine disagrees with what this repo assumes.
 #
-# nwg-hello.json sets "monitor_nums": [1] so the greeter only appears on DP-3.
-# nwg-hello gives every monitor's window an exclusive keyboard grab and the
-# last one created wins, so with two windows typing went to the wrong screen.
+# nwg-hello.json's "monitor_nums" puts the greeter on DP-3 only (GDK index 0).
+# With several monitors, nwg-hello gives every monitor's window an exclusive
+# keyboard grab and the last one created wins, so typing can go to the wrong
+# screen.
 # "form_on_monitors" does not help (its empty windows grab the keyboard too).
 # To re-derive GDK monitor indices after a layout change:
 #   python3 -c 'import gi; gi.require_version("Gdk","3.0"); from gi.repository import Gdk

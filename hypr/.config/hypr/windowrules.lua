@@ -28,7 +28,7 @@ hl.window_rule({
 })
 
 -- Games: steam_app_<appid> (Steam/Proton), gamescope, and native games with
--- their own class (cs2). Fullscreen on workspace 10 on the OLED; `immediate`
+-- their own class (cs2). Fullscreen on workspace 10 on DP-3; `immediate`
 -- allows tearing for lower latency (needs general.allow_tearing).
 hl.window_rule({
     name       = "games",
