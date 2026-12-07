@@ -55,6 +55,7 @@ hl.config({
     misc = {
         disable_hyprland_logo   = true,
         force_default_wallpaper = 0,
+        vrr                     = 2,   -- fullscreen only; OLED flickers with VRR on the desktop
     },
 })
 
