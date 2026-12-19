@@ -37,6 +37,7 @@ hl.window_rule({
     workspace  = "10",
     fullscreen = true,
     immediate  = true,
+    content    = "game",   -- enables render.direct_scanout = 2
 })
 
 -- Stop a new tiled window from taking over a workspace's maximized state and
