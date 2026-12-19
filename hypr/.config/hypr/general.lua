@@ -55,7 +55,10 @@ hl.config({
     misc = {
         disable_hyprland_logo   = true,
         force_default_wallpaper = 0,
-        vrr                     = 1,   -- always on
+        -- Fullscreen only: VRR on the desktop tears video in other windows
+        -- while a game runs. OLED: turn FreeSync on in the monitor's menu for
+        -- this to work; if games go black after the monitor wakes, set 0.
+        vrr                     = 2,
     },
 })
 
