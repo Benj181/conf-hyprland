@@ -8,12 +8,6 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    name  = "float-blueman",
-    match = { class = "^(blueman-manager)$" },
-    float = true,
-})
-
-hl.window_rule({
     name  = "float-pip",
     match = { class = "^(Picture-in-Picture)$" },
     float = true,

@@ -58,7 +58,7 @@
         "format-no-controller": "",
         "tooltip-format": "{controller_alias}\t{controller_address}",
         "tooltip-format-connected": "{controller_alias}\n{device_enumerate}",
-        "on-click": "blueman-manager"
+        "on-click": "kitty -e bluetui"
     },
 
     "network": {

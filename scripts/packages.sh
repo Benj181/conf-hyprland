@@ -32,7 +32,7 @@ core=(
     network-manager-applet       # nm-connection-editor for waybar's network module
     bluez
     bluez-utils
-    blueman
+    bluetui
     btop
     grim
     slurp
